@@ -1,0 +1,9 @@
+# Downloaded tools and SDK (fetched by scripts/bootstrap.sh)
+sdk/
+tools/packwright.AppImage
+tools/ps5-payload-sdk.zip
+
+# Build outputs
+out/
+*.o
+*.elf
