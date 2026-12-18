@@ -7,3 +7,4 @@ tools/ps5-payload-sdk.zip
 out/
 *.o
 *.elf
+eboot.bin
